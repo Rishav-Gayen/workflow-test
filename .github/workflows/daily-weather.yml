@@ -3,6 +3,7 @@ name: Daily Weather Check
 on:
   schedule:
     - cron: '30 0 * * *'  # 6:00 AM IST
+  workflow_dispatch:
 
 jobs:
   run:
