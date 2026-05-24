@@ -10,7 +10,7 @@ MY_EMAIL = os.getenv("MY_EMAIL")
 MY_PASSWORD = os.getenv("MY_PASSWORD")
 
 BASE_URL = "http://api.weatherapi.com/v1/forecast.json"
-CITY_NAME = "Meghalaya"
+CITY_NAME = "Kolkata"
 
 query_params = {
     "key": API_KEY,
